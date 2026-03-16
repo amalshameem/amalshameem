@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I'm Amal, a university student based in Germany.
+
+I build and design whatever I find interesting.
+
+If something comes up in my mind, there's a probability that I'll build it.
+
